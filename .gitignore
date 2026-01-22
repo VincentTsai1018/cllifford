@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# OS/IDE
+.DS_Store
+.vscode/
+
+# Virtual env
+.venv/
+env/
+venv/
+
+# Logs/outputs
+*.log
+outputs/
+runs/
+wandb/
+checkpoints/
+
+# Data (DO NOT COMMIT)
+datasets/
+data_cache/
+*.tar.gz
+*.mp4
+*.webm
+*.avi
+*.mov
